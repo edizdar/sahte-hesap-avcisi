@@ -1,0 +1,34 @@
+targets:
+  full_names:
+    - "Örnek Ad Soyad"
+  base_handles:
+    - "ornekrumuz"
+  context_keywords: []
+legitimate_accounts: []
+profile_images: []
+settings:
+  depth: standard
+  enable_osint: true
+  enable_direct_check: true
+  google_alerts_rss_urls: []
+  concurrency: 12
+  timeout: 5.0
+  desktop_notification: true
+  notification_sound: true
+  auto_open_report_on_new: true
+  schedule_times:
+    - "19:00"
+    - "20:30"
+    - "22:00"
+    - "23:30"
+  platforms:
+    instagram: true
+    tiktok: true
+    x_twitter: false
+    facebook: true
+    telegram: false
+    threads: false
+    youtube: false
+    github: false
+    pinterest: false
+    snapchat: false

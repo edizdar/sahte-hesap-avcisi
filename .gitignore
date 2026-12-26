@@ -1,0 +1,23 @@
+# Kişisel yapılandırma ve yerel veriler (ASLA paylaşılmaz)
+config.yaml
+data/
+reports/
+dist/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+
+# Android build & local SDK
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+android/*.iml
+android/app/*.iml
+android/.idea/
+*.jks
+*.keystore

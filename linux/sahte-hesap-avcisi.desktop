@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Sahte Hesap Avcısı
+Comment=Sosyal Medya Taklit ve Sahte Hesap Tespit Sistemi
+Exec=python3 -c "import os, sys, urllib.parse; k = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] else '.'; p = urllib.parse.unquote(urllib.parse.urlparse(k).path) if k.startswith('file://') else k; os.execvp('bash', ['bash', os.path.join(os.path.dirname(os.path.abspath(p)), 'baslat.sh')])" %k
+Icon=security-high
+Terminal=false
+StartupNotify=true
+Categories=Utility;Security;

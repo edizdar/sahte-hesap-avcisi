@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_scan"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="@string/tab_scan" />
+    <item
+        android:id="@+id/nav_accounts"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/tab_accounts" />
+    <item
+        android:id="@+id/nav_targets"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="@string/tab_targets" />
+    <item
+        android:id="@+id/nav_photo"
+        android:icon="@android:drawable/ic_menu_camera"
+        android:title="@string/tab_photo" />
+</menu>

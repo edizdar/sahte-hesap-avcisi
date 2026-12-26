@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Sahte Hesap Avcısı</string>
+    <string name="tab_scan">Tarama</string>
+    <string name="tab_accounts">Tespitler</string>
+    <string name="tab_targets">Hedefler</string>
+    <string name="tab_photo">Yüz Radarı</string>
+</resources>
